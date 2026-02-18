@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/gnanavallilakshmanan/Desktop/91762315057_PLACEMENT_TRAINING/L2/ARRAYS",
+      "program": "/Users/gnanavallilakshmanan/Desktop/91762315057_PLACEMENT_TRAINING/L2/ARRAYS/build/Debug/outDebug"
+    }
+  ]
+}
